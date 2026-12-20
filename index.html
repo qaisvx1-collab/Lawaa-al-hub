@@ -910,6 +910,10 @@
     }
 
     updateUI();
-  </script>
+  </script> 
+  <div id="nav-bar-fix" style="position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:9999;display:flex;gap:10px;background:rgba(15,20,38,0.92);padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.2);">
+  <button type="button" onclick="window.prevSlide ? window.prevSlide() : history.back()" style="padding:8px 14px;border-radius:999px;border:none;cursor:pointer;">السابق</button>
+  <button type="button" onclick="window.nextSlide ? window.nextSlide() : null" style="padding:8px 14px;border-radius:999px;border:none;cursor:pointer;">التالي</button>
+  </div>
 </body>
 </html>
